@@ -1,1 +1,65 @@
+.TextovePolePrePythonKod
+{
+    resize:none;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:50vw;
+    height:60vh;
+}
 
+.NadpisUlohy
+{
+    text-align:center;
+}
+
+.ZadanieUlohy
+{
+    text-align:center;
+}
+
+.TlacidloRUN
+{
+    position:absolute;
+    top:90%;
+    left:50%;
+    transform:translate(-50%,-50%)
+}
+
+.ZobrazVystup
+{
+    position:absolute;
+    top:80%;
+    left:60%;
+}
+
+.NadpisVystup
+{
+    position:absolute;
+    top:80%;
+    left:50%;
+}
+
+.Domov
+{
+    position:absolute;
+    top:95%;
+    left:96%;
+}
+
+.PythonUlohy
+{
+    text-align:center;
+}
+
+.Popis
+{
+    text-align:center;
+}
+
+body
+{
+    background-color:lightgreen;
+    color:black;
+}
